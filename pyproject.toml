@@ -1,0 +1,16 @@
+[project]
+name = "user-simulator"
+version = "0.1.0"
+description = "Simulate e-commerce user sessions and emit events to a PostgreSQL database"
+requires-python = ">=3.10"
+dependencies = [
+    "psycopg2-binary>=2.9",
+    "python-dotenv>=1.0",
+]
+
+[project.scripts]
+simulate = "main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

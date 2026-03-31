@@ -1,4 +1,9 @@
-*.session.sql
-__pycache__/
+# Environment
 .env
-.vscode
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
