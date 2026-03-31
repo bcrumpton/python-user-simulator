@@ -1,0 +1,4 @@
+*.session.sql
+__pycache__/
+.env
+.vscode
