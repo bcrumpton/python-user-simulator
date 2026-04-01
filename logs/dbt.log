@@ -1,0 +1,43 @@
+[0m22:47:27.463896 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10562d880>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x128986f90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x128986ba0>]}
+
+
+============================== 22:47:27.467405 | 17166151-17ff-4813-9d97-a46fa70ebf74 ==============================
+[0m22:47:27.467405 [info ] [MainThread]: Running with dbt=1.11.7
+[0m22:47:27.467783 [debug] [MainThread]: running dbt with arguments {'use_colors': 'True', 'target_path': 'None', 'version_check': 'True', 'send_anonymous_usage_stats': 'True', 'printer_width': '80', 'log_path': 'logs', 'partial_parse': 'True', 'no_print': 'None', 'write_json': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'warn_error': 'None', 'introspect': 'True', 'profiles_dir': '/Users/breadcrumb/.dbt', 'cache_selected_only': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'quiet': 'False', 'fail_fast': 'False', 'debug': 'False', 'static_parser': 'True', 'log_cache_events': 'False', 'invocation_command': 'dbt init transform', 'log_format': 'default'}
+[0m22:47:27.480380 [info ] [MainThread]: Creating dbt configuration folder at /Users/breadcrumb/.dbt
+[0m22:47:27.481346 [info ] [MainThread]: A project called transform already exists here.
+[0m22:47:27.595316 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 0.1843415, "process_in_blocks": "0", "process_kernel_time": 0.161852, "process_mem_max_rss": "109477888", "process_out_blocks": "0", "process_user_time": 0.931543}
+[0m22:47:27.595746 [debug] [MainThread]: Command `dbt init` succeeded at 22:47:27.595682 after 0.18 seconds
+[0m22:47:27.595989 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x128986de0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1285513a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106f30ad0>]}
+[0m22:47:27.596248 [debug] [MainThread]: Flushing usage events
+[0m22:47:27.765280 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:50:09.705314 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111052d20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1110f2ba0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112986b10>]}
+
+
+============================== 22:50:09.708671 | b7127171-a490-4915-a321-208b9e765ddb ==============================
+[0m22:50:09.708671 [info ] [MainThread]: Running with dbt=1.11.7
+[0m22:50:09.709068 [debug] [MainThread]: running dbt with arguments {'no_print': 'None', 'send_anonymous_usage_stats': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'log_path': 'logs', 'partial_parse': 'True', 'warn_error': 'None', 'write_json': 'True', 'target_path': 'None', 'printer_width': '80', 'log_cache_events': 'False', 'static_parser': 'True', 'introspect': 'True', 'log_format': 'default', 'cache_selected_only': 'False', 'empty': 'None', 'invocation_command': 'dbt init', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': '/Users/breadcrumb/.dbt', 'fail_fast': 'False', 'indirect_selection': 'eager', 'use_colors': 'True', 'debug': 'False'}
+[0m22:50:27.646268 [debug] [MainThread]: Starter project path: /Users/breadcrumb/Projects/personal/python-user-simulator/.venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m22:50:27.655295 [info ] [MainThread]: 
+Your new dbt project "ab_simulator" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m22:50:27.656770 [info ] [MainThread]: Setting up your profile.
+[0m22:52:29.450363 [info ] [MainThread]: Profile ab_simulator written to /Users/breadcrumb/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m22:52:29.457221 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 139.79482, "process_in_blocks": "0", "process_kernel_time": 0.162373, "process_mem_max_rss": "108576768", "process_out_blocks": "0", "process_user_time": 0.894844}
+[0m22:52:29.458318 [debug] [MainThread]: Command `dbt init` succeeded at 22:52:29.458062 after 139.80 seconds
+[0m22:52:29.459302 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112a44560>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112a45760>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112abb680>]}
+[0m22:52:29.460306 [debug] [MainThread]: Flushing usage events
+[0m22:52:29.675908 [debug] [MainThread]: An error was encountered while trying to flush usage events
