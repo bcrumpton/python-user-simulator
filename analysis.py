@@ -10,7 +10,7 @@ def fetch_results():
     cursor = conn.cursor()
     cursor.execute("""
         SELECT variant, total_users, conversions, conversion_rate
-        FROM dbt.mart_experiment_results
+        FROM public.mart_experiment_results
         ORDER BY variant
     """)
     rows = cursor.fetchall()

@@ -41,3 +41,16 @@ Happy modeling!
 [0m22:52:29.459302 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112a44560>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112a45760>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112abb680>]}
 [0m22:52:29.460306 [debug] [MainThread]: Flushing usage events
 [0m22:52:29.675908 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:13:07.758831 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1084de210>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108856a50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10830ff50>]}
+
+
+============================== 21:13:07.775295 | 3fa79661-4afb-4aa1-8e6f-c2c16d13343d ==============================
+[0m21:13:07.775295 [info ] [MainThread]: Running with dbt=1.11.7
+[0m21:13:07.775538 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'fail_fast': 'False', 'target_path': 'None', 'log_path': 'logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'debug': 'False', 'use_colors': 'True', 'profiles_dir': '/Users/breadcrumb/.dbt', 'cache_selected_only': 'False', 'invocation_command': 'dbt init', 'log_cache_events': 'False', 'no_print': 'None', 'partial_parse': 'True', 'warn_error': 'None', 'static_parser': 'True', 'write_json': 'True', 'printer_width': '80', 'log_format': 'default', 'send_anonymous_usage_stats': 'True', 'empty': 'None', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False'}
+[0m21:13:07.799620 [info ] [MainThread]: Creating dbt configuration folder at /Users/breadcrumb/.dbt
+[0m21:13:17.386093 [info ] [MainThread]: A project called ab_simulator already exists here.
+[0m21:13:17.387536 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 9.660831, "process_in_blocks": "0", "process_kernel_time": 0.071926, "process_mem_max_rss": "128221184", "process_out_blocks": "0", "process_user_time": 0.460488}
+[0m21:13:17.388207 [debug] [MainThread]: Command `dbt init` succeeded at 21:13:17.388081 after 9.66 seconds
+[0m21:13:17.388697 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10817ec00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1084de210>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1075fd760>]}
+[0m21:13:17.389211 [debug] [MainThread]: Flushing usage events
+[0m21:13:17.595868 [debug] [MainThread]: An error was encountered while trying to flush usage events

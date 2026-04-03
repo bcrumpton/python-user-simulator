@@ -1,5 +1,5 @@
 
-  create view "ab_simulator"."dbt"."stg_events__dbt_tmp"
+  create view "ab_simulator"."public"."stg_events__dbt_tmp"
     
     
   as (

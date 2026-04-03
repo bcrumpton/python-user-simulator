@@ -530,3 +530,336 @@ drop table if exists "ab_simulator"."dbt"."mart_experiment_results__dbt_backup" 
 [0m12:03:28.750397 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1063834d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106383590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x102c090a0>]}
 [0m12:03:28.750638 [debug] [MainThread]: Flushing usage events
 [0m12:03:29.191156 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:17:02.989165 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104c77980>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104661160>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1046610d0>]}
+
+
+============================== 21:17:02.991358 | 297ce8d4-2fad-438b-bf6f-c45a75e6c8a6 ==============================
+[0m21:17:02.991358 [info ] [MainThread]: Running with dbt=1.11.7
+[0m21:17:02.991608 [debug] [MainThread]: running dbt with arguments {'no_print': 'None', 'invocation_command': 'dbt run', 'log_path': '/Users/breadcrumb/Projects/personal/python-user-simulator/transform/logs', 'use_experimental_parser': 'False', 'profiles_dir': '/Users/breadcrumb/.dbt', 'fail_fast': 'False', 'empty': 'False', 'version_check': 'True', 'printer_width': '80', 'target_path': 'None', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'debug': 'False', 'log_cache_events': 'False', 'use_colors': 'True', 'introspect': 'True', 'static_parser': 'True', 'log_format': 'default', 'warn_error': 'None', 'write_json': 'True', 'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True'}
+[0m21:17:03.066933 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '297ce8d4-2fad-438b-bf6f-c45a75e6c8a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105a11430>]}
+[0m21:17:03.084809 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '297ce8d4-2fad-438b-bf6f-c45a75e6c8a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105191280>]}
+[0m21:17:03.085342 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m21:17:03.130685 [debug] [MainThread]: checksum: b80718358155fc17c3559352095564dd56ada1cc1a1c0ef2e62c857e71583775, vars: {}, profile: , target: , version: 1.11.7
+[0m21:17:03.152282 [info ] [MainThread]: Unable to do partial parsing because profile has changed
+[0m21:17:03.152486 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '297ce8d4-2fad-438b-bf6f-c45a75e6c8a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104ce1a60>]}
+[0m21:17:03.457177 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '297ce8d4-2fad-438b-bf6f-c45a75e6c8a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105a90b30>]}
+[0m21:17:03.474648 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/breadcrumb/Projects/personal/python-user-simulator/transform/target/manifest.json
+[0m21:17:03.475839 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/breadcrumb/Projects/personal/python-user-simulator/transform/target/semantic_manifest.json
+[0m21:17:03.491617 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '297ce8d4-2fad-438b-bf6f-c45a75e6c8a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105a11520>]}
+[0m21:17:03.491820 [info ] [MainThread]: Found 4 models, 465 macros
+[0m21:17:03.491955 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '297ce8d4-2fad-438b-bf6f-c45a75e6c8a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1054d3800>]}
+[0m21:17:03.492585 [info ] [MainThread]: 
+[0m21:17:03.492724 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m21:17:03.492831 [info ] [MainThread]: 
+[0m21:17:03.493011 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m21:17:03.494340 [debug] [ThreadPool]: Acquiring new postgres connection 'list_ab_simulator'
+[0m21:17:03.531677 [debug] [ThreadPool]: Using postgres connection "list_ab_simulator"
+[0m21:17:03.531881 [debug] [ThreadPool]: On list_ab_simulator: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ab_simulator", "target_name": "dev", "connection_name": "list_ab_simulator"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m21:17:03.531997 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:17:03.580571 [debug] [ThreadPool]: SQL status: SELECT 4 in 0.049 seconds
+[0m21:17:03.581189 [debug] [ThreadPool]: On list_ab_simulator: Close
+[0m21:17:03.581746 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_ab_simulator, now list_ab_simulator_public)
+[0m21:17:03.584098 [debug] [ThreadPool]: Using postgres connection "list_ab_simulator_public"
+[0m21:17:03.584260 [debug] [ThreadPool]: On list_ab_simulator_public: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ab_simulator", "target_name": "dev", "connection_name": "list_ab_simulator_public"} */
+select
+      'ab_simulator' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public'
+    union all
+    select
+      'ab_simulator' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public'
+    union all
+    select
+      'ab_simulator' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public'
+  
+[0m21:17:03.584380 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m21:17:03.602466 [debug] [ThreadPool]: SQL status: SELECT 1 in 0.018 seconds
+[0m21:17:03.603049 [debug] [ThreadPool]: On list_ab_simulator_public: ROLLBACK
+[0m21:17:03.603255 [debug] [ThreadPool]: On list_ab_simulator_public: Close
+[0m21:17:03.605168 [debug] [MainThread]: Using postgres connection "master"
+[0m21:17:03.605349 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ab_simulator", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m21:17:03.605496 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:17:03.619848 [debug] [MainThread]: SQL status: SELECT 0 in 0.014 seconds
+[0m21:17:03.620435 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '297ce8d4-2fad-438b-bf6f-c45a75e6c8a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106432ff0>]}
+[0m21:17:03.620658 [debug] [MainThread]: On master: ROLLBACK
+[0m21:17:03.620880 [debug] [MainThread]: On master: COMMIT
+[0m21:17:03.621007 [debug] [MainThread]: Using postgres connection "master"
+[0m21:17:03.621122 [debug] [MainThread]: On master: COMMIT
+[0m21:17:03.621400 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m21:17:03.621512 [debug] [MainThread]: On master: Close
+[0m21:17:03.623698 [debug] [Thread-1 (]: Began running node model.transform.stg_events
+[0m21:17:03.623939 [info ] [Thread-1 (]: 1 of 4 START sql view model public.stg_events .................................. [RUN]
+[0m21:17:03.624135 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_ab_simulator_public, now model.transform.stg_events)
+[0m21:17:03.624272 [debug] [Thread-1 (]: Began compiling node model.transform.stg_events
+[0m21:17:03.626931 [debug] [Thread-1 (]: Writing injected SQL for node "model.transform.stg_events"
+[0m21:17:03.627218 [debug] [Thread-1 (]: Began executing node model.transform.stg_events
+[0m21:17:03.639845 [debug] [Thread-1 (]: Writing runtime sql for node "model.transform.stg_events"
+[0m21:17:03.640219 [debug] [Thread-1 (]: Using postgres connection "model.transform.stg_events"
+[0m21:17:03.640361 [debug] [Thread-1 (]: On model.transform.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ab_simulator", "target_name": "dev", "node_id": "model.transform.stg_events"} */
+
+  create view "ab_simulator"."public"."stg_events__dbt_tmp"
+    
+    
+  as (
+    with source as (
+    select
+        event_id,
+        user_id,
+        event_type,
+        variant,
+        timestamp,
+        properties
+    from public.raw_events
+)
+
+select * from source
+  );
+[0m21:17:03.640486 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:17:03.658697 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.018 seconds
+[0m21:17:03.662040 [debug] [Thread-1 (]: Using postgres connection "model.transform.stg_events"
+[0m21:17:03.662214 [debug] [Thread-1 (]: On model.transform.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ab_simulator", "target_name": "dev", "node_id": "model.transform.stg_events"} */
+alter table "ab_simulator"."public"."stg_events__dbt_tmp" rename to "stg_events"
+[0m21:17:03.662586 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:17:03.668786 [debug] [Thread-1 (]: On model.transform.stg_events: COMMIT
+[0m21:17:03.668980 [debug] [Thread-1 (]: Using postgres connection "model.transform.stg_events"
+[0m21:17:03.669120 [debug] [Thread-1 (]: On model.transform.stg_events: COMMIT
+[0m21:17:03.669853 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:17:03.672090 [debug] [Thread-1 (]: Applying DROP to: "ab_simulator"."public"."stg_events__dbt_backup"
+[0m21:17:03.673833 [debug] [Thread-1 (]: Using postgres connection "model.transform.stg_events"
+[0m21:17:03.673970 [debug] [Thread-1 (]: On model.transform.stg_events: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ab_simulator", "target_name": "dev", "node_id": "model.transform.stg_events"} */
+drop view if exists "ab_simulator"."public"."stg_events__dbt_backup" cascade
+[0m21:17:03.674215 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.000 seconds
+[0m21:17:03.675088 [debug] [Thread-1 (]: On model.transform.stg_events: Close
+[0m21:17:03.676094 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '297ce8d4-2fad-438b-bf6f-c45a75e6c8a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1019e55e0>]}
+[0m21:17:03.676348 [info ] [Thread-1 (]: 1 of 4 OK created sql view model public.stg_events ............................. [[32mCREATE VIEW[0m in 0.05s]
+[0m21:17:03.676561 [debug] [Thread-1 (]: Finished running node model.transform.stg_events
+[0m21:17:03.676843 [debug] [Thread-3 (]: Began running node model.transform.fct_experiment_assignments
+[0m21:17:03.677006 [info ] [Thread-3 (]: 2 of 4 START sql table model public.fct_experiment_assignments ................. [RUN]
+[0m21:17:03.677264 [debug] [Thread-3 (]: Acquiring new postgres connection 'model.transform.fct_experiment_assignments'
+[0m21:17:03.677412 [debug] [Thread-3 (]: Began compiling node model.transform.fct_experiment_assignments
+[0m21:17:03.678417 [debug] [Thread-3 (]: Writing injected SQL for node "model.transform.fct_experiment_assignments"
+[0m21:17:03.678788 [debug] [Thread-3 (]: Began executing node model.transform.fct_experiment_assignments
+[0m21:17:03.686211 [debug] [Thread-3 (]: Writing runtime sql for node "model.transform.fct_experiment_assignments"
+[0m21:17:03.686514 [debug] [Thread-3 (]: Using postgres connection "model.transform.fct_experiment_assignments"
+[0m21:17:03.686653 [debug] [Thread-3 (]: On model.transform.fct_experiment_assignments: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ab_simulator", "target_name": "dev", "node_id": "model.transform.fct_experiment_assignments"} */
+
+  
+    
+
+  create  table "ab_simulator"."public"."fct_experiment_assignments__dbt_tmp"
+  
+  
+    as
+  
+  (
+    with sessions as (
+    select
+        user_id,
+        variant,
+        min(timestamp) as first_seen_at
+    from "ab_simulator"."public"."stg_events"
+    where event_type = 'session_start'
+    group by user_id, variant
+)
+
+select * from sessions
+  );
+  
+[0m21:17:03.686781 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m21:17:03.759262 [debug] [Thread-3 (]: SQL status: SELECT 50000 in 0.072 seconds
+[0m21:17:03.762596 [debug] [Thread-3 (]: Using postgres connection "model.transform.fct_experiment_assignments"
+[0m21:17:03.762791 [debug] [Thread-3 (]: On model.transform.fct_experiment_assignments: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ab_simulator", "target_name": "dev", "node_id": "model.transform.fct_experiment_assignments"} */
+alter table "ab_simulator"."public"."fct_experiment_assignments__dbt_tmp" rename to "fct_experiment_assignments"
+[0m21:17:03.763234 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:17:03.763715 [debug] [Thread-3 (]: On model.transform.fct_experiment_assignments: COMMIT
+[0m21:17:03.763824 [debug] [Thread-3 (]: Using postgres connection "model.transform.fct_experiment_assignments"
+[0m21:17:03.763921 [debug] [Thread-3 (]: On model.transform.fct_experiment_assignments: COMMIT
+[0m21:17:03.765176 [debug] [Thread-3 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:17:03.765880 [debug] [Thread-3 (]: Applying DROP to: "ab_simulator"."public"."fct_experiment_assignments__dbt_backup"
+[0m21:17:03.767509 [debug] [Thread-3 (]: Using postgres connection "model.transform.fct_experiment_assignments"
+[0m21:17:03.767679 [debug] [Thread-3 (]: On model.transform.fct_experiment_assignments: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ab_simulator", "target_name": "dev", "node_id": "model.transform.fct_experiment_assignments"} */
+drop table if exists "ab_simulator"."public"."fct_experiment_assignments__dbt_backup" cascade
+[0m21:17:03.767940 [debug] [Thread-3 (]: SQL status: DROP TABLE in 0.000 seconds
+[0m21:17:03.768324 [debug] [Thread-3 (]: On model.transform.fct_experiment_assignments: Close
+[0m21:17:03.768547 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '297ce8d4-2fad-438b-bf6f-c45a75e6c8a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106868770>]}
+[0m21:17:03.768759 [info ] [Thread-3 (]: 2 of 4 OK created sql table model public.fct_experiment_assignments ............ [[32mSELECT 50000[0m in 0.09s]
+[0m21:17:03.768960 [debug] [Thread-3 (]: Finished running node model.transform.fct_experiment_assignments
+[0m21:17:03.769232 [debug] [Thread-2 (]: Began running node model.transform.fct_conversions
+[0m21:17:03.769385 [info ] [Thread-2 (]: 3 of 4 START sql table model public.fct_conversions ............................ [RUN]
+[0m21:17:03.769600 [debug] [Thread-2 (]: Acquiring new postgres connection 'model.transform.fct_conversions'
+[0m21:17:03.769716 [debug] [Thread-2 (]: Began compiling node model.transform.fct_conversions
+[0m21:17:03.770680 [debug] [Thread-2 (]: Writing injected SQL for node "model.transform.fct_conversions"
+[0m21:17:03.771018 [debug] [Thread-2 (]: Began executing node model.transform.fct_conversions
+[0m21:17:03.772069 [debug] [Thread-2 (]: Writing runtime sql for node "model.transform.fct_conversions"
+[0m21:17:03.772502 [debug] [Thread-2 (]: Using postgres connection "model.transform.fct_conversions"
+[0m21:17:03.772654 [debug] [Thread-2 (]: On model.transform.fct_conversions: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ab_simulator", "target_name": "dev", "node_id": "model.transform.fct_conversions"} */
+
+  
+    
+
+  create  table "ab_simulator"."public"."fct_conversions__dbt_tmp"
+  
+  
+    as
+  
+  (
+    with conversions as (
+    select
+        user_id,
+        timestamp as converted_at,
+        (properties->>'order_value')::numeric as order_value
+    from "ab_simulator"."public"."stg_events"
+    where event_type = 'checkout_complete'
+)
+
+select
+    a.user_id,
+    a.variant,
+    a.first_seen_at,
+    case when c.user_id is not null then true else false end as converted,
+    c.order_value
+from "ab_simulator"."public"."fct_experiment_assignments" a
+left join conversions c on a.user_id = c.user_id
+  );
+  
+[0m21:17:03.772776 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m21:17:03.816439 [debug] [Thread-2 (]: SQL status: SELECT 50000 in 0.044 seconds
+[0m21:17:03.818920 [debug] [Thread-2 (]: Using postgres connection "model.transform.fct_conversions"
+[0m21:17:03.819049 [debug] [Thread-2 (]: On model.transform.fct_conversions: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ab_simulator", "target_name": "dev", "node_id": "model.transform.fct_conversions"} */
+alter table "ab_simulator"."public"."fct_conversions__dbt_tmp" rename to "fct_conversions"
+[0m21:17:03.819463 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:17:03.819924 [debug] [Thread-2 (]: On model.transform.fct_conversions: COMMIT
+[0m21:17:03.820038 [debug] [Thread-2 (]: Using postgres connection "model.transform.fct_conversions"
+[0m21:17:03.820136 [debug] [Thread-2 (]: On model.transform.fct_conversions: COMMIT
+[0m21:17:03.821568 [debug] [Thread-2 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:17:03.822523 [debug] [Thread-2 (]: Applying DROP to: "ab_simulator"."public"."fct_conversions__dbt_backup"
+[0m21:17:03.822827 [debug] [Thread-2 (]: Using postgres connection "model.transform.fct_conversions"
+[0m21:17:03.822951 [debug] [Thread-2 (]: On model.transform.fct_conversions: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ab_simulator", "target_name": "dev", "node_id": "model.transform.fct_conversions"} */
+drop table if exists "ab_simulator"."public"."fct_conversions__dbt_backup" cascade
+[0m21:17:03.823168 [debug] [Thread-2 (]: SQL status: DROP TABLE in 0.000 seconds
+[0m21:17:03.823562 [debug] [Thread-2 (]: On model.transform.fct_conversions: Close
+[0m21:17:03.823790 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '297ce8d4-2fad-438b-bf6f-c45a75e6c8a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1068cfdd0>]}
+[0m21:17:03.824003 [info ] [Thread-2 (]: 3 of 4 OK created sql table model public.fct_conversions ....................... [[32mSELECT 50000[0m in 0.05s]
+[0m21:17:03.824201 [debug] [Thread-2 (]: Finished running node model.transform.fct_conversions
+[0m21:17:03.824469 [debug] [Thread-4 (]: Began running node model.transform.mart_experiment_results
+[0m21:17:03.824672 [info ] [Thread-4 (]: 4 of 4 START sql table model public.mart_experiment_results .................... [RUN]
+[0m21:17:03.824899 [debug] [Thread-4 (]: Acquiring new postgres connection 'model.transform.mart_experiment_results'
+[0m21:17:03.825039 [debug] [Thread-4 (]: Began compiling node model.transform.mart_experiment_results
+[0m21:17:03.826316 [debug] [Thread-4 (]: Writing injected SQL for node "model.transform.mart_experiment_results"
+[0m21:17:03.826679 [debug] [Thread-4 (]: Began executing node model.transform.mart_experiment_results
+[0m21:17:03.827977 [debug] [Thread-4 (]: Writing runtime sql for node "model.transform.mart_experiment_results"
+[0m21:17:03.828272 [debug] [Thread-4 (]: Using postgres connection "model.transform.mart_experiment_results"
+[0m21:17:03.828387 [debug] [Thread-4 (]: On model.transform.mart_experiment_results: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ab_simulator", "target_name": "dev", "node_id": "model.transform.mart_experiment_results"} */
+
+  
+    
+
+  create  table "ab_simulator"."public"."mart_experiment_results__dbt_tmp"
+  
+  
+    as
+  
+  (
+    select
+    variant,
+    count(*) as total_users,
+    sum(case when converted then 1 else 0 end) as conversions,
+    round(sum(case when converted then 1 else 0 end)::numeric / count(*), 4) as conversion_rate
+from "ab_simulator"."public"."fct_conversions"
+group by variant
+  );
+  
+[0m21:17:03.828499 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m21:17:03.844885 [debug] [Thread-4 (]: SQL status: SELECT 2 in 0.016 seconds
+[0m21:17:03.846576 [debug] [Thread-4 (]: Using postgres connection "model.transform.mart_experiment_results"
+[0m21:17:03.846782 [debug] [Thread-4 (]: On model.transform.mart_experiment_results: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ab_simulator", "target_name": "dev", "node_id": "model.transform.mart_experiment_results"} */
+alter table "ab_simulator"."public"."mart_experiment_results__dbt_tmp" rename to "mart_experiment_results"
+[0m21:17:03.847105 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:17:03.847529 [debug] [Thread-4 (]: On model.transform.mart_experiment_results: COMMIT
+[0m21:17:03.847636 [debug] [Thread-4 (]: Using postgres connection "model.transform.mart_experiment_results"
+[0m21:17:03.847731 [debug] [Thread-4 (]: On model.transform.mart_experiment_results: COMMIT
+[0m21:17:03.847967 [debug] [Thread-4 (]: SQL status: COMMIT in 0.000 seconds
+[0m21:17:03.848754 [debug] [Thread-4 (]: Applying DROP to: "ab_simulator"."public"."mart_experiment_results__dbt_backup"
+[0m21:17:03.849291 [debug] [Thread-4 (]: Using postgres connection "model.transform.mart_experiment_results"
+[0m21:17:03.849474 [debug] [Thread-4 (]: On model.transform.mart_experiment_results: /* {"app": "dbt", "dbt_version": "1.11.7", "profile_name": "ab_simulator", "target_name": "dev", "node_id": "model.transform.mart_experiment_results"} */
+drop table if exists "ab_simulator"."public"."mart_experiment_results__dbt_backup" cascade
+[0m21:17:03.849709 [debug] [Thread-4 (]: SQL status: DROP TABLE in 0.000 seconds
+[0m21:17:03.850117 [debug] [Thread-4 (]: On model.transform.mart_experiment_results: Close
+[0m21:17:03.850339 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '297ce8d4-2fad-438b-bf6f-c45a75e6c8a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1068cd460>]}
+[0m21:17:03.850547 [info ] [Thread-4 (]: 4 of 4 OK created sql table model public.mart_experiment_results ............... [[32mSELECT 2[0m in 0.03s]
+[0m21:17:03.850744 [debug] [Thread-4 (]: Finished running node model.transform.mart_experiment_results
+[0m21:17:03.851217 [debug] [MainThread]: On master: COMMIT
+[0m21:17:03.851358 [debug] [MainThread]: Using postgres connection "master"
+[0m21:17:03.851488 [debug] [MainThread]: On master: COMMIT
+[0m21:17:03.851609 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m21:17:03.865427 [debug] [MainThread]: SQL status: COMMIT in 0.014 seconds
+[0m21:17:03.865631 [debug] [MainThread]: On master: Close
+[0m21:17:03.865903 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m21:17:03.866160 [debug] [MainThread]: Connection 'model.transform.stg_events' was properly closed.
+[0m21:17:03.866274 [debug] [MainThread]: Connection 'model.transform.fct_experiment_assignments' was properly closed.
+[0m21:17:03.866370 [debug] [MainThread]: Connection 'model.transform.fct_conversions' was properly closed.
+[0m21:17:03.866451 [debug] [MainThread]: Connection 'model.transform.mart_experiment_results' was properly closed.
+[0m21:17:03.866583 [info ] [MainThread]: 
+[0m21:17:03.866712 [info ] [MainThread]: Finished running 3 table models, 1 view model in 0 hours 0 minutes and 0.37 seconds (0.37s).
+[0m21:17:03.867109 [debug] [MainThread]: Command end result
+[0m21:17:03.875775 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/breadcrumb/Projects/personal/python-user-simulator/transform/target/manifest.json
+[0m21:17:03.876435 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/breadcrumb/Projects/personal/python-user-simulator/transform/target/semantic_manifest.json
+[0m21:17:03.878419 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/breadcrumb/Projects/personal/python-user-simulator/transform/target/run_results.json
+[0m21:17:03.878525 [info ] [MainThread]: 
+[0m21:17:03.878654 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m21:17:03.878758 [info ] [MainThread]: 
+[0m21:17:03.878870 [info ] [MainThread]: Done. PASS=4 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=4
+[0m21:17:03.879124 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 0.91505873, "process_in_blocks": "0", "process_kernel_time": 0.14711, "process_mem_max_rss": "133136384", "process_out_blocks": "0", "process_user_time": 0.967209}
+[0m21:17:03.879335 [debug] [MainThread]: Command `dbt run` succeeded at 21:17:03.879299 after 0.92 seconds
+[0m21:17:03.879492 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10491a030>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104c77980>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106344740>]}
+[0m21:17:03.879648 [debug] [MainThread]: Flushing usage events
+[0m21:17:04.063797 [debug] [MainThread]: An error was encountered while trying to flush usage events
